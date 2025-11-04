@@ -1,0 +1,32 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+}
+header{
+    width: 150;
+    height: 250px;
+    background-color: hotpink;
+    display: flex;
+    flex-direction: row;
+    
+}
+img{
+    width: 300px;
+    height: 200px;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    list-style-type: none;
+    justify-content: end;
+    padding-top: -170px;
+li{
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    background-color: deeppink;
+    padding: 10px;
+    border-radius: 15px;
+}
